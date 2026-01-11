@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: aquamarine;
+    text-align: center;
+}
+.container {
+    height : 70px;
+    position: relative;
+    left: 530px;
+    top: 100px;
+    
+}
+.game {
+    height: 60vmin;
+    width: 60vmin;
+  gap: 1.5vmin;
+}
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    box-shadow: 0 0 1rem rgb(107, 6, 6);
+    font-size: x-large;
+    border-radius: 0.5cm;
+}
